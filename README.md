@@ -1,6 +1,6 @@
 # Zeitpolier
 
-## [⬇ App herunterladen (Version 0.8)](https://github.com/herrweigt/zeitpolier-updates/raw/main/Zeitpolier.apk)
+## [⬇ App herunterladen (Version 0.9)](https://github.com/herrweigt/zeitpolier-updates/raw/main/Zeitpolier.apk)
 
 1. Oben auf den Link tippen und den Download bestätigen.
 2. Die Datei öffnen und die Installation aus dieser Quelle erlauben.
